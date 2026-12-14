@@ -1,4 +1,8 @@
-// AnnouncementBar.jsx – TODO (built in a later step)
+// components/customer/AnnouncementBar.jsx – green banner at the top (turned on in Admin > Edit website)
+import { useSite } from "../../context/SiteContext";
+
 export default function AnnouncementBar() {
-  return null;
+  const { site } = useSite();
+  if (!site.annOn || !site.annText) return null;
+  return <div className="ann">{site.annText}</div>;
 }

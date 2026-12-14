@@ -1,4 +1,10 @@
-// ProtectedRoute.jsx – TODO (built in a later step)
-export default function ProtectedRoute() {
-  return null;
+// routes/ProtectedRoute.jsx – only logged-in admins can open admin pages
+import { Navigate, useLocation } from "react-router-dom";
+import useAuth from "../hooks/useAuth";
+
+export default function ProtectedRoute({ children }) {
+  const { isAuthenticated } = useAuth();
+  const location = useLocation();
+  if (!isAuthenticated) return <Navigate to="/admin/login" replace state={{ from: location }} />;
+  return children;
 }
