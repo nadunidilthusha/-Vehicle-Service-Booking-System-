@@ -1,4 +1,4 @@
-// StatusChip.jsx – TODO (built in a later step)
-export default function StatusChip() {
-  return null;
+// components/common/StatusChip.jsx – coloured Pending / Approved / Completed / Rejected label
+export default function StatusChip({ status }) {
+  return <span className={`chip ${status.toLowerCase()}`}>{status}</span>;
 }

@@ -1,1 +1,2 @@
-/* variables.css – TODO */
+/* Colors and fonts used everywhere (green + white theme) */
+:root{--bg:#f3f8f5;--card:#fff;--ink:#0d2b1d;--muted:#64796d;--line:#e2eee7;--g:#16a34a;--gd:#0b6b32;--deep:#073d1d;--mint:#ecf9f1;--mint2:#d3f1df;--lime:#a3e635;--amber:#b45309;--amberbg:#fff1d6;--blue:#1d4ed8;--bluebg:#e3edff;--red:#c0341d;--redbg:#fde8e4;--f:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif}
